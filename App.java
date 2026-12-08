@@ -12,7 +12,7 @@ public class App {
         );
 
         server.createContext("/", exchange -> {
-           String response = "Hello Vinod! My CI/CD journey started!";
+           String response = "Hello Vinod! My CI/CD journey has started.....!";
 
             byte[] responseBytes =
                 response.getBytes(StandardCharsets.UTF_8);
