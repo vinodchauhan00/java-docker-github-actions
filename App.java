@@ -12,7 +12,7 @@ public class App {
         );
 
         server.createContext("/", exchange -> {
-            String response = "Hello from GitHub Actions and Docker!";
+           String response = "Hello Vinod! My CI/CD journey started!";
 
             byte[] responseBytes =
                 response.getBytes(StandardCharsets.UTF_8);
